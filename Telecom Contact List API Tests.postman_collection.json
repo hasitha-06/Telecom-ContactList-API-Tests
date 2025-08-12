@@ -1,0 +1,91 @@
+{
+	"info": {
+		"_postman_id": "ea73aa1c-5e0a-4ed3-a91e-5904d0f9336a",
+		"name": "Telecom Contact List API Tests",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45578976",
+		"_collection_link": "https://hasitha-2638470.postman.co/workspace/Telecom-API-Testing~bc4943ba-603a-4e01-ba2c-8c4b45731603/collection/45578976-ea73aa1c-5e0a-4ed3-a91e-5904d0f9336a?action=share&source=collection_link&creator=45578976"
+	},
+	"item": [
+		{
+			"name": "TC_01_Add_New_User",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "TC_02",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Tc_03",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "TC_04",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "TC-05",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "TC_06",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "TC_07",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "TC_08",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "TC_09",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "TC_10",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
